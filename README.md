@@ -40,7 +40,7 @@ ielts-homepage/
 ##  Setup Instructions
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/ielts-homepage.git
+   git clone https://github.com/niharikasharma87266/ielts-homepage.git
    cd ielts-homepage
 
 ## install dependency
